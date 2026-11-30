@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>12 Claude Code로 내 화면 · 생성형 AI 활용능력 향상교육</title>
+<title>12 관심사 PRD → Claude Code로 내 화면 · 생성형 AI 활용능력 향상교육</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&family=Nanum+Gothic+Coding&display=swap">
 <link rel="stylesheet" href="assets/site.css">
 </head>
@@ -19,57 +19,139 @@
     <div class="group"><a href="index.html">처음 화면</a><a href="prework.html">사전 과제 안내</a></div>
     <div class="group"><h3>사전 강의 (수업 전)</h3><a href="m01.html"><span class="n">01</span>구글 업무 계정 만들기</a><a href="m02.html"><span class="n">02</span>ChatGPT · Claude · GitHub 가입</a></div>
     <div class="group"><h3>본 강의</h3><a href="m03.html"><span class="n">03</span>프롬프트 · 파일 · 프로젝트</a><a href="m04.html"><span class="n">04</span>옵시디언: 내 업무 폴더 보기</a><a href="m05.html"><span class="n">05</span>PRD 작성하기</a><a href="m06.html"><span class="n">06</span>스킬 만들기</a><a href="m07.html"><span class="n">07</span>PRD로 결과물 만들기</a><a href="m08.html"><span class="n">08</span>AI 브라우저 Aside</a></div>
-    <div class="group"><h3>심화 · 직접 만들기</h3><a href="m09.html"><span class="n">09</span>HTML · CSS · JS 맛보기</a><a href="m10.html"><span class="n">10</span>Netlify 배포</a><a href="m12.html" aria-current="page"><span class="n">12</span>Claude Code로 내 화면</a></div>
+    <div class="group"><h3>심화 · 직접 만들기</h3><a href="flow.html"><span class="n">▶</span>흐름도: 웹 주소가 되기까지</a><a href="m09.html"><span class="n">09</span>HTML · CSS · JS 맛보기</a><a href="m10.html"><span class="n">10</span>Netlify 배포</a><a href="m12.html" aria-current="page"><span class="n">12</span>관심사 PRD → Claude Code로 내 화면</a></div>
     <div class="group"><h3>선택 자료 (수업 외)</h3><a href="m11.html"><span class="n">11</span>Firebase 공용 장부 (선택)</a></div>
     <div class="group"><h3>자료</h3><a href="prompts.html">프롬프트 모음</a><a href="files.html">실습 파일 내려받기</a></div>
   </nav>
   </aside>
   <main>
-    <article><header class="hero"><span class="hero-no">12</span><div class="hero-body"><p class="eyebrow">2일차 · 심화 · 2교시</p><h1>Claude Code로 내 PRD 화면 만들고 배포하기</h1><div class="hero-prog"><div class="prog" aria-label="전체 11개 중 11번째"><span style="width:100.0%"></span></div><span class="prog-t">11 / 11</span></div></div></header>
+    <article><header class="hero"><span class="hero-no">12</span><div class="hero-body"><p class="eyebrow">2일차 · 7~9교시</p><h1>내 관심사로 PRD 쓰고, Claude Code로 만들어 배포하기</h1><div class="hero-prog"><div class="prog" aria-label="전체 11개 중 11번째"><span style="width:100.0%"></span></div><span class="prog-t">11 / 11</span></div></div></header>
 <p>📌 <strong>이 과정의 Claude Team 계정에는 Claude Code가 포함되어 있어 모두 직접 실습합니다.</strong></p>
-<p>모듈 10에서는 준비물 화면을 <strong>손으로</strong> 끌어다 놓아 배포했습니다. 이번에는 어제 쓰고 다듬은 <strong>내 PRD</strong>를 <strong>AI 에이전트(Claude Code)</strong> 에게 건네, 어제 시안으로 본 <strong>내 화면을 제대로 만들어 웹에 공개</strong>합니다. 말로 지시하면 Claude가 저장소에 파일을 만들고, 시험하고, 커밋·푸시까지 합니다. 사람은 검토하고 승인한 뒤 배포합니다.</p>
-<p>과정의 마지막 장면은 <strong>각자 자기 PRD로 만든 화면을 휴대폰으로 여는 것</strong>입니다. 여행 준비물 화면을 따라 만들었던 그 흐름을, 이번엔 내 주제로 합니다.</p>
-<p>모듈 08의 AI 브라우저(Aside)가 <strong>웹사이트 화면</strong>을 조작했다면, Claude Code는 <strong>저장소의 파일과 코드</strong>를 조작합니다.</p>
-<p>이 모듈의 핵심은 &quot;AI가 해 준다&quot;가 아니라 <strong>&quot;AI가 한 일을 내가 검토하고 승인한다&quot;</strong> 입니다.</p>
-<pre><code class="language-그림"> 모듈 10 (손으로):  나 ── 폴더 끌어다 놓기 ─────────────────────────▶ Netlify
- 모듈 12 (AI와):    나 ── 지시 ──▶ Claude Code ── 커밋·푸시 ──▶ GitHub ──▶ Netlify (저절로)
-                     ▲                                          │
-                     └──────────── 변경 내용 검토·승인 ◀──────────┘
-</code></pre>
 <blockquote>
-<p>💡 모듈 6에서 만든 <strong>스킬</strong>은 Claude Code에서도 같은 방식으로 씁니다. 업무 방법을 SKILL.md로 적어 두면, 사람에게 하듯 AI 에이전트에게도 매뉴얼을 건넬 수 있습니다.</p>
+<p>⏱ <strong>2일차 7~9교시, 세 교시(150분)를 이 모듈 하나로 진행합니다.</strong> 각자 준비해 온 <strong>개인 관심사 한 가지</strong>로 PRD를 쓰고, 그 PRD를 Claude Code에 건네 화면을 만들고, 검토해서 웹에 공개한 뒤, 휴대폰으로 써 보고 한 번 더 고칩니다. 09(화면 구조)와 10(손으로 배포)은 과정 뒤 복습 자료로 돌립니다.</p>
 </blockquote>
-<h2>이 과정의 진행 (Claude Team)</h2>
+<blockquote>
+<p>🗺 <strong>시작 전에:</strong> 오늘 할 일 전체를 한 장으로 본 <strong><a href="flow.html">흐름도: 내 화면이 웹 주소가 되기까지</a></strong> 를 먼저 열어 보세요. 네 곳(Claude Code → GitHub → Netlify → 휴대폰)을 지나는 아홉 단계입니다.</p>
+</blockquote>
+<p>여행 준비물 화면으로 배운 흐름을, 이번에는 <strong>내가 좋아하는 일</strong>로 처음부터 끝까지 해 봅니다.</p>
+<pre><code class="language-그림"> 7교시   ① 저장소·Claude Code 연결 → ② 관심사 PRD 인터뷰 → ③ PRD 건네고 계획 요청
+ 8교시   ④ 계획 확인·승인 → ⑤ 만들기 v0.1 → ⑥ 검토 → ⑦ 합치고 배포
+ 9교시   ⑧ 휴대폰으로 시험 → ⑨ 고치기 v0.2 (미리보기로 확인 후 합치기) → ⑩ 사용 설명·PRD 정리
+</code></pre>
+<p>이 모듈의 핵심은 &quot;AI가 해 준다&quot;가 아니라 아래 순서를 지키는 것입니다.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
+<th>순서</th>
 <th>누가</th>
-<th>하는 일</th>
+<th>무엇을</th>
 </tr>
 </thead>
 <tbody><tr>
-<td><strong>교육생 모두</strong></td>
-<td>각자 새 저장소 <code>my-tool</code> 에서 0~5단계. 화면 주제는 <strong>A. 내 PRD</strong> 또는 <strong>B. 공공데이터</strong> 중 하나</td>
+<td>기획</td>
+<td><strong>사람</strong></td>
+<td>무엇을, 누구를 위해, 어디까지 만들지 PRD로 정한다</td>
 </tr>
 <tr>
-<td>강사</td>
-<td>앞 화면에서 한 단계 먼저 보여 주고, 4단계(검토)는 함께 읽기</td>
+<td>계획</td>
+<td>AI → <strong>사람 승인</strong></td>
+<td>AI가 만들 방법을 먼저 말하고, 사람이 승인한 뒤에 만든다</td>
+</tr>
+<tr>
+<td>만들기</td>
+<td>AI</td>
+<td>코드를 쓰고, 스스로 시험하고, 연습장(브랜치)에 저장한다</td>
+</tr>
+<tr>
+<td>검토·결재</td>
+<td><strong>사람</strong></td>
+<td>표·질문·화면으로 확인하고, 합치기(결재)를 누른다</td>
+</tr>
+<tr>
+<td>확인</td>
+<td><strong>사람</strong></td>
+<td>휴대폰에서 PRD의 성공 기준을 직접 해 본다</td>
+</tr>
+</tbody></table></div>
+<pre><code class="language-그림"> 내 PRD ──▶ Claude Code ──▶ 계획 ──(승인)──▶ 브랜치에 만들기 ──(검토)──▶ 합치기 ──▶ main ──▶ Netlify ──▶ 📱 내 화면
+   ▲                                                                                                  │
+   └──────────────────────────────── 써 보고 고칠 점 (v0.2) ◀─────────────────────────────────────────────┘
+</code></pre>
+<blockquote>
+<p>💡 모듈 08의 AI 브라우저(Aside)는 <strong>웹사이트 화면</strong>을 조작했습니다. Claude Code는 <strong>저장소의 파일과 코드</strong>를 조작합니다. 둘 다 &quot;AI가 손을 움직이고, 사람이 승인한다&quot;는 점은 같습니다.</p>
+</blockquote>
+<h2>주제 고르기: 내 관심사 한 가지</h2>
+<p>어제 안내한 대로 <strong>개인 관심사 하나</strong>를 준비해 왔습니다. 업무가 아니어도 됩니다. 이 모듈에서는 아래 조건에 맞게 크기를 줄입니다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>조건</th>
+<th>이유</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>화면 1장, 핵심 기능 3개</strong></td>
+<td>한 시간 안에 만들고 검토할 수 있는 크기</td>
+</tr>
+<tr>
+<td>기록은 <strong>이 휴대폰(브라우저)에만</strong> 저장</td>
+<td>로그인·여러 사람 공유(데이터베이스)는 이번 범위 밖</td>
+</tr>
+<tr>
+<td>실제 이름·연락처·주소를 넣지 않음</td>
+<td>배포한 주소는 <strong>누구나 열 수 있습니다</strong></td>
+</tr>
+</tbody></table></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>관심사</th>
+<th>이런 화면으로</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>운동·등산</td>
+<td>운동 기록과 이번 주 횟수·시간 합계, 목표 달성률</td>
+</tr>
+<tr>
+<td>독서</td>
+<td>읽은 책 목록, 별점, 이번 달 읽은 쪽수</td>
+</tr>
+<tr>
+<td>반려동물</td>
+<td>산책·사료·병원 기록, 다음 접종일 D-day</td>
+</tr>
+<tr>
+<td>캠핑·낚시</td>
+<td>준비물 체크리스트와 챙김률, 장소별 메모</td>
+</tr>
+<tr>
+<td>텃밭·화분</td>
+<td>작물별 물 준 날, 다음에 줄 날 알림 표시</td>
+</tr>
+<tr>
+<td>가계부·저축</td>
+<td>항목별 지출 합계, 이번 달 남은 예산</td>
+</tr>
+<tr>
+<td>아이 공부</td>
+<td>과목별 공부 시간, 칭찬 스티커 개수</td>
 </tr>
 </tbody></table></div>
 <hr>
-<section class="do do-h2"><p class="do-tag"><span>✋ 실습</span> 약 5분 · 직접 해 보는 부분</p><h2>0단계: GitHub 저장소 만들고 Claude Code 연결하기 (8교시 시작, 5분)</h2>
-<p>GitHub은 <strong>파일과 고친 기록을 보관하는 창고</strong>입니다(가입은 사전 과제). 고칠 때마다 남기는 기록(<strong>커밋</strong>)은 게임의 <strong>세이브 포인트</strong>와 같아서, 화면이 망가져도 그 시점으로 돌아갈 수 있습니다. 창고는 <strong>공유 클라우드 폴더</strong>처럼 다른 서비스(Netlify)가 지켜볼 수 있습니다. 이번에는 Claude Code가 이 창고에 코드를 쓰고, Netlify가 창고를 지켜보다가 바뀌면 <strong>저절로 다시 배포</strong>합니다. 10에서 손으로 끌어다 놓은 일을 AI와 Netlify가 대신하는 셈입니다.</p>
-<p><strong>① 내 화면용 저장소 만들기</strong></p>
+<section class="do do-h2"><p class="do-tag"><span>✋ 실습</span> 약 15분 · 직접 해 보는 부분</p><h2>① 저장소 만들고 Claude Code 연결하기 (7교시, 15분)</h2>
+<p>GitHub은 <strong>파일과 고친 기록을 보관하는 창고</strong>입니다(가입은 사전 과제). 고칠 때마다 남기는 기록(<strong>커밋</strong>)은 게임의 <strong>세이브 포인트</strong>라서, 화면이 망가져도 그 시점으로 돌아갈 수 있습니다. 오늘은 Claude Code가 이 창고에 코드를 쓰고, Netlify가 창고를 지켜보다가 바뀌면 <strong>저절로 다시 배포</strong>합니다.</p>
+<p><strong>저장소 만들기</strong></p>
 <ol>
 <li><a class="site" href="https://github.com/" target="_blank" rel="noopener"><code>github.com</code></a> 로그인 → 오른쪽 위 <strong>[+]</strong> → <strong>[New repository]</strong></li>
 <li><strong>Repository name</strong>: <code>my-tool</code></li>
-<li><strong>Private</strong> 선택 — 내 업무 내용이 담기므로 이번에는 <strong>비공개</strong></li>
+<li><strong>Private</strong> 선택</li>
 <li><strong>Add a README file</strong> ✅ 체크 (빈 저장소면 Claude Code가 작업을 시작하지 못합니다)</li>
 <li><strong>[Create repository]</strong></li>
 </ol>
-<p><strong>② Claude Code 연결</strong></p>
+<p><strong>Claude Code 연결</strong></p>
 <ol>
-<li>업무 Chrome 프로필에서 <a class="site" href="https://claude.ai/code" target="_blank" rel="noopener"><code>claude.ai/code</code></a> 접속 (Claude Code <strong>웹 버전</strong>. 프로그램 설치가 필요 없어 행정망 PC에 적합)</li>
+<li>업무 Chrome 프로필에서 <a class="site" href="https://claude.ai/code" target="_blank" rel="noopener"><code>claude.ai/code</code></a> 접속 (웹 버전이라 설치가 필요 없습니다)</li>
 <li><strong>GitHub 연결</strong> (PC에 프로그램을 까는 것이 아니라, 브라우저에서 <strong>Claude에게 내 GitHub 출입 권한을 주는</strong> 과정입니다)<ul>
 <li>화면의 <strong>[GitHub 연결]</strong>(Connect GitHub) 버튼 → GitHub 로그인(사전 과제에서 만든 계정)</li>
 <li><strong>Install Claude</strong> 권한 화면이 나오면 <strong>Only select repositories</strong> → <code>my-tool</code> <strong>하나만</strong> 고르고 → <strong>[Install]</strong> (영어 버튼 이름이 Install이라 &quot;설치&quot;라고 부릅니다)</li>
@@ -79,93 +161,142 @@
 <li>작업할 저장소로 <code>my-tool</code> 을 고릅니다. 목록에 보이면 준비 완료입니다.</li>
 </ol>
 <blockquote>
-<p>💡 <strong>왜 저장소 하나만 고를까?</strong> 로그인은 &quot;누구인지 확인&quot;하는 <strong>사원증</strong>, 저장소를 고르는 것은 &quot;어느 방에 들어갈 수 있는지&quot; 정하는 <strong>출입 권한</strong>입니다. 사원증이 있어도 서버실에 아무나 들어가지 않듯, AI에게도 <strong>필요한 방(저장소) 하나만</strong> 열어 줍니다.</p>
+<p>💡 <strong>왜 저장소 하나만 열어 줄까?</strong> 로그인은 &quot;누구인지 확인&quot;하는 <strong>사원증</strong>, 저장소 선택은 &quot;어느 방에 들어갈 수 있는지&quot; 정하는 <strong>출입 권한</strong>입니다. AI에게도 <strong>필요한 방 하나만</strong> 열어 줍니다.</p>
 </blockquote>
-</section><section class="do do-h2"><p class="do-tag"><span>✋ 실습</span> 약 5분 · 직접 해 보는 부분</p><h2>1단계: 내 PRD 다듬기 (5분)</h2>
-<p><strong>옵시디언</strong>에서 <code>01_기획(PRD)</code> 의 <strong>내 PRD</strong>를 열어, 어제 07-3에서 맨 아래 <code>## 바꿀 점</code> 에 적어 둔 3가지를 본문에 반영하고 아래 세 가지를 확인합니다.</p>
+</section><section class="do do-h2"><p class="do-tag"><span>✋ 실습</span> 약 25분 · 직접 해 보는 부분</p><h2>② 관심사 PRD 인터뷰 (7교시, 25분)</h2>
+<p><strong>Claude 일반 대화</strong>(claude.ai, Claude Code 아님)에서 새 대화를 열고 아래 [바로 해 보기]로 프롬프트를 만들어 붙여넣습니다.</p>
+<blockquote>
+<p>💡 <strong>어제 06에서 PRD 인터뷰 스킬을 등록하지 못했어도 괜찮습니다.</strong> 이 프롬프트에 인터뷰 방법(한 번에 질문 1~2개, 7개 항목 순서, [확인 필요] 표시)이 모두 들어 있어서 스킬 없이도 똑같이 인터뷰가 진행됩니다. 스킬은 과정 뒤에 &quot;○○를 기획하고 싶어&quot; 한마디로 인터뷰를 시작하고 싶을 때 등록하면 됩니다: <strong>PRD 인터뷰 스킬 (ZIP)</strong> 내려받기 <span class="file-inline">📎 PRD 인터뷰 스킬 (Claude에 바로 올리는 ZIP) <a class="btn" href="files/prd-interview.zip" download="prd-interview.zip">내려받기</a></span> → Claude <strong>설정 → 기능(Capabilities) → 스킬(Skills) → [스킬 업로드]</strong> → 켜기 (06의 6-2와 같은 방법)</p>
+</blockquote>
+<div class="lab" data-lab="fill" data-tpl="interest-prd" data-time="약 25분"></div>
+
+<ol>
+<li>질문에 편하게 답합니다. 모르면 &quot;추천해 줘&quot;라고 해도 됩니다.</li>
+<li>완성된 PRD에서 <strong>[확인 필요]</strong> 를 찾아 내 답으로 바꿔 달라고 하거나 직접 고칩니다.</li>
+<li>아래 표로 스스로 점검합니다. 하나라도 ❌이면 Claude에게 &quot;○○를 고쳐 줘&quot;라고 합니다.</li>
+</ol>
 <div class="table-wrap"><table>
 <thead>
 <tr>
+<th>점검</th>
 <th>확인</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>핵심 기능이 <strong>3개</strong>인가? (4개 이상이면 나머지는 &quot;다음에&quot;)</td>
+<td>□</td>
+</tr>
+<tr>
+<td><strong>범위 밖</strong>에 &quot;로그인, 여러 사람 공유, 외부 서버&quot;가 있나?</td>
+<td>□</td>
+</tr>
+<tr>
+<td><strong>성공 기준 3개</strong>가 휴대폰에서 눌러 볼 수 있는 문장인가?</td>
+<td>□</td>
+</tr>
+<tr>
+<td>실제 이름·연락처·주소가 없나?</td>
+<td>□</td>
+</tr>
+</tbody></table></div>
+<ol start="4">
+<li>PRD를 내려받아 <strong>옵시디언</strong>의 <code>01_기획(PRD)</code> 폴더에 <code>PRD.md</code>로 저장합니다 (다운로드 폴더에서 옮기기).</li>
+</ol>
+</section><section class="do do-h2"><p class="do-tag"><span>✋ 실습</span> 약 5분 · 직접 해 보는 부분</p><h2>③ PRD 건네고 계획 먼저 받기 (7교시 끝, 5분)</h2>
+<p>GitHub 연결은 Claude Code에게 저장소 <strong>출입 권한</strong>을 준 것일 뿐, 내 PC(옵시디언)에 있는 PRD는 아직 Claude가 볼 수 없습니다. 그래서 PRD를 <strong>Claude Code 입력창에 붙여넣고</strong>, Claude가 직접 저장소에 <code>PRD.md</code> 파일로 저장하게 합니다. GitHub 화면에서 파일을 올릴 필요가 없습니다.</p>
+<p>PRD가 저장소에 파일로 남으면 Claude Code가 언제든 다시 읽을 수 있고, 고친 기록(⑨의 변경 기록)도 쌓입니다. 설계도를 공사 현장 사무실 벽에 붙여 두는 것과 같습니다.</p>
+<p>그리고 바로 만들라고 하지 않고 <strong>계획부터</strong> 받습니다. 공사 전에 시공 계획서를 받아 보는 것과 같습니다. 계획 단계에서 잘못을 찾으면 1분이면 고치지만, 다 만든 뒤에 찾으면 10분이 걸립니다.</p>
+<ol>
+<li><a class="site" href="https://claude.ai/code" target="_blank" rel="noopener"><code>claude.ai/code</code></a> 에서 저장소 <code>my-tool</code> 을 고릅니다.</li>
+<li>옵시디언에서 <code>PRD.md</code> 를 열어 전체 복사합니다 (Ctrl + A → Ctrl + C).</li>
+<li>아래 [바로 해 보기]의 칸에 붙여넣고 <strong>[프롬프트 복사]</strong> → Claude Code 입력창에 붙여넣어 보냅니다.</li>
+</ol>
+<div class="lab" data-lab="fill" data-tpl="cc-plan"></div>
+
+<p>Claude가 PRD를 저장하고 계획을 쓰는 동안(1~3분) 쉬는 시간입니다.</p>
+<h3>읽을거리: 깃허브에는 무엇을 올릴까? (쉬는 시간에)</h3>
+<p>방금 <code>PRD.md</code> 가 저장소에 올라갔습니다. 그렇다고 내 일과 관련된 파일을 <strong>전부</strong> 올리지는 않습니다. 깃허브에는 <strong>다시 만들 수 없는 것</strong>과 <strong>사람이 직접 쓴 것</strong>을 올리고, 프로그램이 자동으로 만들어 내는 것이나 남이 보면 안 되는 것은 뺍니다.</p>
+<p><strong>보통 올리는 것</strong></p>
+<ul>
+<li><strong>코드 파일:</strong> 이제 만들 <code>index.html</code> 같은 것</li>
+<li><strong>문서:</strong> <code>PRD.md</code>, <code>README.md</code>, 사용 설명서</li>
+<li><strong>설정 파일:</strong> 어떤 라이브러리를 쓰는지 적은 목록 같은 것</li>
+<li><strong>직접 만든 이미지·아이콘:</strong> 화면에 들어가는 그림</li>
+<li><strong>테스트 코드:</strong> 프로그램이 제대로 도는지 확인하는 코드</li>
+</ul>
+<p><strong>보통 올리지 않는 것</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>종류</th>
+<th>예</th>
 <th>이유</th>
 </tr>
 </thead>
 <tbody><tr>
-<td><strong>4번 핵심 기능</strong>이 3~5개인가?</td>
-<td>한 시간 안에 만들 수 있는 크기. 많으면 &quot;있으면 좋음&quot;은 다음으로</td>
+<td>자동으로 생기는 결과물</td>
+<td>빌드 결과 폴더, 임시 파일</td>
+<td>코드만 있으면 언제든 다시 만들 수 있음</td>
 </tr>
 <tr>
-<td><strong>6번 범위 밖</strong>에 &quot;로그인, 여러 사람 공유(데이터베이스)&quot; 가 있나?</td>
-<td>기록은 <strong>이 브라우저에만</strong> 저장하는 화면으로 만든다 (10에서 확인한 한계 그대로)</td>
+<td>내려받은 외부 라이브러리</td>
+<td><code>node_modules</code> 폴더</td>
+<td>아주 크고, 목록만 있으면 다시 내려받을 수 있음</td>
 </tr>
 <tr>
-<td>실제 이름·연락처·내부 자료가 들어 있지 않나?</td>
-<td>저장소와 AI에게 건네는 내용이므로 예시로 바꾼다</td>
+<td><strong>비밀 정보</strong></td>
+<td>비밀번호, API 키, <code>.env</code> 파일</td>
+<td><strong>한 번 올라가면 지워도 기록(커밋)에 남아</strong> 위험함</td>
+</tr>
+<tr>
+<td><strong>개인정보·실제 사용 기록</strong></td>
+<td>고객·민원인 정보, 사용자가 입력한 데이터</td>
+<td>코드와 데이터는 따로 보관함</td>
+</tr>
+<tr>
+<td>내 컴퓨터 전용 설정</td>
+<td>편집기 설정, <code>.DS_Store</code></td>
+<td>다른 사람에게는 필요 없음</td>
+</tr>
+<tr>
+<td>아주 큰 파일</td>
+<td>동영상, 큰 데이터 파일</td>
+<td>저장소가 무거워짐 (따로 보관하는 방법이 있음)</td>
 </tr>
 </tbody></table></div>
-</section><section class="do do-h2"><p class="do-tag"><span>✋ 실습</span> 약 5분 · 직접 해 보는 부분</p><h2>1단계-B: 공공데이터 파일 준비 (B를 고른 경우, 5분)</h2>
-<p>아래 두 파일 중 하나를 고릅니다. 처음이면 <strong>기본</strong>을 권합니다.</p>
+<p>빼야 할 파일은 보통 <code>.gitignore</code> 라는 파일에 이름을 적어 둡니다. 그러면 실수로 커밋하는 일을 막을 수 있습니다. 회사 문서로 치면 <strong>&quot;외부 반출 금지 목록&quot;</strong> 입니다.</p>
+<p><strong>이번 실습에 대입하면</strong></p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
 <th>구분</th>
-<th>파일 (공공데이터포털에서 이 이름으로 검색)</th>
-<th>크기</th>
-<th>만들어 볼 화면</th>
+<th>파일</th>
 </tr>
 </thead>
 <tbody><tr>
-<td><strong>기본</strong></td>
-<td>소방청_화재인명피해 지역별 성별 현황</td>
-<td>작은 표</td>
-<td>시도별 사상자 막대그래프, 전국 평균보다 많은 지역 강조</td>
+<td>올리는 것</td>
+<td><code>PRD.md</code>(방금 올림), 만들 <code>index.html</code>, ⑩의 <code>README.md</code></td>
 </tr>
 <tr>
-<td>대안</td>
-<td>소방청_가스누출(폭발) 화재 발생 현황</td>
-<td>약 300줄</td>
-<td>연도·장소별 건수, 많은 장소 순위</td>
+<td>올라가지 않는 것</td>
+<td>화면에서 <strong>내가 입력한 기록</strong>. 사용자 데이터라서 내 휴대폰 브라우저(localStorage)에 남는 것이 맞습니다</td>
 </tr>
-</tbody></table></div>
+<tr>
+<td>판단이 필요한 것</td>
+<td>참고 자료(후기 원문, 사진, 메모). 올려도 되고 안 올려도 됩니다. 실제 개발이라면 <code>docs/</code> 폴더에 함께 두는 경우가 많습니다. 단, 실명·연락처가 있으면 올리지 않습니다</td>
+</tr>
+</tbody></table></div></section>
+<hr>
+<section class="do do-h2"><p class="do-tag"><span>✋ 실습</span> 약 10분 · 직접 해 보는 부분</p><h2>④ 계획 확인하고 승인하기 (8교시 시작, 10분)</h2>
 <ol>
-<li><code>data.go.kr</code> (공공데이터포털)에서 위 파일 이름으로 검색 → <strong>파일데이터</strong> → <strong>[다운로드]</strong> (로그인 없이 받을 수 있음)</li>
-<li>받은 파일 이름을 <code>data.csv</code> 로 바꾸기 (한글·띄어쓰기가 든 파일 이름은 웹 주소에서 말썽이 날 수 있음)</li>
-<li>GitHub <code>my-tool</code> 저장소 → <strong>[Add file] → [Upload files]</strong> → <code>data.csv</code> 끌어다 놓기 → <strong>[Commit changes]</strong></li>
+<li>Claude가 내놓은 <strong>화면 그림</strong>과 <strong>기능 3줄</strong>을 PRD와 비교합니다. PRD에 없는 기능이 끼어 있으면 &quot;○○는 빼 줘&quot;라고 합니다.</li>
+<li>Claude의 <strong>질문</strong>에 답합니다. 답한 내용 중 중요한 것은 &quot;이 답을 PRD.md에도 반영해 줘&quot;라고 덧붙입니다.</li>
+<li>계획이 마음에 들면 ⑤로 갑니다. 이것이 <strong>첫 번째 승인</strong>입니다.</li>
 </ol>
-<blockquote>
-<p>(과정 뒤) 더 큰 자료로 해 보고 싶으면 <strong>소방청_연간화재통계</strong>(약 3만 7천 줄, 화재 1건 = 1줄)로 시도·장소·발화요인별 집계를 만들어 봅니다. 파일이 커서 시간이 더 걸립니다.</p>
-</blockquote>
-<blockquote>
-<p>공공데이터는 <strong>누구나 쓸 수 있게 공개된 자료</strong>라 비공개 저장소에 올려도, 배포해서 보여 줘도 됩니다. 다만 화면에 <strong>출처(공공데이터포털, 제공기관, 기준일)</strong> 를 꼭 적습니다.</p>
-</blockquote>
-</section><section class="do do-h2"><p class="do-tag"><span>✋ 실습</span> 약 5분 · 직접 해 보는 부분</p><h2>2단계: Claude Code에 지시하기 (5분)</h2>
-<p>아래 [바로 해 보기]에서 <strong>A</strong> 또는 <strong>B</strong>를 고르고 칸을 채운 뒤 <strong>[프롬프트 복사]</strong> → Claude Code 입력창에 붙여넣습니다. 칸 채우기가 낯설면 그 아래 <strong>원본</strong>을 복사해 괄호 자리만 바꿔도 됩니다.</p>
-<div class="lab" data-lab="fill" data-tpl="cc-prd,cc-data"></div>
+</section><section class="do do-h2"><p class="do-tag"><span>✋ 실습</span> 약 15분 · 직접 해 보는 부분</p><h2>⑤ 만들기 v0.1 (8교시, 15분)</h2>
+<p>계획을 승인하고 만들게 합니다.</p>
+<div class="lab" data-lab="fill" data-tpl="cc-build"></div>
 
-<p><strong>A. 내 PRD 화면</strong></p>
-<pre><code>이 저장소에 아래 PRD의 화면을 만들어 줘.
-
-(여기에 내 PRD 전체를 붙여넣기)
-
-- index.html 파일 하나로 만들고, 외부 서버나 데이터베이스 없이 기록은 이 브라우저(localStorage)에만 저장해 줘
-- 휴대폰 화면(폭 약 400px)에서 가로 스크롤 없이 보이게 해 줘
-- 실제 개인정보 대신 예시 데이터로 처음 화면을 보여 줘
-- 다 만든 뒤 PRD 7번 성공 기준대로 시험해 보고, 기준마다 통과 여부를 표로 알려 줘
-- 커밋 메시지는 한국어로 &quot;내 PRD 화면 v0.1&quot;
-</code></pre>
-<p><strong>B. 공공데이터 화면</strong></p>
-<pre><code>이 저장소의 data.csv는 공공데이터포털에서 받은 &quot;[파일 이름]&quot; 자료야.
-이 데이터로 한눈에 보는 현황 화면을 index.html 파일 하나로 만들어 줘.
-
-- 먼저 CSV의 칸 이름과 줄 수를 확인해 알려 주고, 어울리는 표·그래프 3가지를 제안한 뒤 첫 번째로 만들어 줘
-- CSV가 EUC-KR(CP949)일 수 있으니 한글이 깨지지 않게 읽어 줘
-- 외부 서버나 외부 프로그램(라이브러리) 없이 같은 저장소의 data.csv를 읽고, 그래프도 직접 그려 줘
-- 휴대폰 화면(폭 약 400px)에서 가로 스크롤 없이 보이게 해 줘
-- 화면 아래에 출처(공공데이터포털, 제공기관, 기준일)를 적어 줘
-- 다 만든 뒤 화면의 숫자 3개를 CSV 원본과 대조해 맞는지 표로 알려 줘
-- 커밋 메시지는 한국어로 &quot;공공데이터 화면 v0.1&quot;
-</code></pre>
-</section><section class="do do-h2"><p class="do-tag"><span>✋ 실습</span> 약 15분 · 직접 해 보는 부분</p><h2>3단계: Claude가 일하는 모습 지켜보기 (15분)</h2>
 <p>화면에 Claude가 하는 일이 차례로 나타납니다.</p>
 <div class="table-wrap"><table>
 <thead>
@@ -180,94 +311,492 @@
 </tr>
 <tr>
 <td>시험 실행</td>
-<td>만든 화면이 PRD 성공 기준대로 동작하는지 확인</td>
+<td>만든 화면이 PRD 성공 기준대로 동작하는지 스스로 확인</td>
 </tr>
 <tr>
 <td>커밋·푸시</td>
-<td>만든 것을 저장해 GitHub 창고에 올림. 커밋은 <strong>세이브 포인트</strong>라 잘못돼도 이 시점으로 돌아갈 수 있음</td>
+<td>만든 것을 GitHub 창고에 저장. <strong>세이브 포인트</strong></td>
 </tr>
 </tbody></table></div>
 <ul>
+<li>Claude Code는 원본(<code>main</code>)을 바로 고치지 않고 <strong>연습장(브랜치)</strong> 에 저장합니다. 내가 확인하고 <strong>합치기</strong> 전까지 실제 화면은 바뀌지 않습니다.</li>
 <li>중간에 <strong>허락을 묻는 화면</strong>이 나오면 무엇을 하려는지 읽고 승인합니다. 모르는 내용이면 승인하지 말고 손을 들어 주세요.</li>
-<li>Claude Code는 원본(<code>main</code>)을 바로 고치지 않고 <strong>연습장(브랜치)</strong> 에 먼저 올립니다. 게임으로 치면 본 저장 파일은 두고 <strong>새 슬롯에 저장</strong>하는 것입니다. 내가 확인하고 <strong>합치기</strong> 전까지는 실제 화면이 바뀌지 않는 안전장치입니다.</li>
+<li>기다리는 동안(3~10분) 옆 사람의 계획과 내 계획을 비교해 봅니다.</li>
 </ul>
-</section><section class="do do-h2"><p class="do-tag"><span>✋ 실습</span> 약 10분 · 직접 해 보는 부분</p><h2>4단계: AI가 한 일 확인하기 (10분) ⭐</h2>
-<p>코드를 한 줄씩 읽지 않아도 됩니다. <strong>표 · 질문 · 화면</strong> 세 가지로 확인합니다.</p>
-<p>먼저 <strong>연습 보고서</strong>로 3~4분 감을 잡은 뒤, 내 화면을 같은 눈으로 확인합니다.</p>
+</section><section class="do do-h2"><p class="do-tag"><span>✋ 실습</span> 약 10분 · 직접 해 보는 부분</p><h2>⑥ AI가 한 일 검토하기 (8교시, 10분) ⭐</h2>
+<p><strong>결재하기 전에 기안문을 훑어보는 것</strong>과 같습니다. 코드는 읽지 않습니다. 아래 <strong>네 가지만</strong> 확인합니다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>확인할 것</th>
+<th>왜</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td><strong>시키지 않은 기능</strong>을 넣었나?</td>
+<td>좋아 보여도 PRD에 없는 기능은 고장과 혼란의 원인</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>다른 사이트로 연결</strong>되는 것이 있나?</td>
+<td>내 화면을 연 사람의 정보가 밖으로 나갈 수 있음</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>실제 이름·전화번호</strong> 같은 것이 들어갔나?</td>
+<td>배포 주소는 누구나 열 수 있음</td>
+</tr>
+<tr>
+<td>4</td>
+<td>&quot;확인했다&quot;는 것이 <strong>진짜 시험한 것</strong>인가?</td>
+<td>AI가 스스로 매긴 점수일 뿐. 진짜 확인은 ⑧에서 내 휴대폰으로</td>
+</tr>
+</tbody></table></div>
+<p><strong>먼저, Claude에게 직접 물어보기 (3분)</strong>: 아래를 그대로 복사해 Claude Code에 보냅니다.</p>
+<pre><code>방금 만든 것을 결재하기 전에 확인하려고 해. 코딩을 모르는 사람에게 설명하듯 아래 표로 답해 줘.
+
+| 확인할 것 | 예/아니요 | 있다면 무엇인지 |
+|---|---|---|
+| PRD에 없는 기능을 넣은 것이 있나? | | |
+| 다른 사이트(외부 주소)에서 불러오거나 보내는 것이 있나? | | |
+| 실제 사람 이름·전화번호·주소처럼 보이는 것이 있나? | | |
+| 성공 기준 중 실제로 시험하지 않고 통과라고 한 것이 있나? | | |
+
+그리고 화면에 무엇이 있고 어떻게 쓰는지 3줄로, 내가 휴대폰에서 꼭 눌러 봐야 할 곳 3군데를 알려 줘.
+</code></pre>
+<p><strong>그다음, 답 보고 고치기 (5분)</strong></p>
+<ul>
+<li>표에 <strong>&quot;예&quot;가 하나도 없으면</strong> → ⑦ 합치기로 갑니다.</li>
+<li><strong>&quot;예&quot;가 있으면</strong> → 그 줄을 그대로 옮겨 고쳐 달라고 합니다. 예) &quot;카카오톡 공유 버튼은 PRD에 없으니 빼 줘&quot;, &quot;예시 데이터에서 전화번호는 빼 줘&quot;, &quot;새로고침해도 기록이 남는지 실제로 시험해 줘&quot;</li>
+<li>고친 뒤에는 같은 질문을 <strong>한 번 더</strong> 보내 &quot;예&quot;가 없어졌는지 확인합니다.</li>
+</ul>
+<p><strong>빨리 끝난 분 (선택, 4분)</strong>: 같은 네 가지로 <strong>남이 받은 보고서</strong>를 검토해 봅니다.</p>
 <div class="lab" data-lab="review"></div>
 
-<ol>
-<li><strong>표 보기:</strong> Claude가 마지막에 보여 준 표를 봅니다. <strong>A</strong>는 성공 기준 표를 내 PRD 7번과 비교, <strong>B</strong>는 숫자 대조 표에서 하나를 직접 CSV(엑셀)로 열어 맞는지 확인</li>
-<li><strong>물어보기:</strong> Claude Code에 이어서 입력합니다.</li>
-</ol>
-<pre><code>방금 만든 것을 코딩을 모르는 사람에게 설명하듯 알려 줘.
-- 화면에 무엇이 있고 어떻게 쓰는지 3줄로
-- PRD 범위 밖 기능을 넣은 것이 있는지
-- 외부 주소나 실제 개인정보가 들어간 것이 있는지
+</section><section class="do do-h2"><p class="do-tag"><span>✋ 실습</span> 약 15분 · 직접 해 보는 부분</p><h2>⑦ 합치고 배포하기 (8교시, 15분)</h2>
+<p>두 가지를 합니다. <strong>(가) 합치기</strong>로 연습장(브랜치)의 화면을 원본(<code>main</code>)에 넣고, <strong>(나) Netlify 연결</strong>로 원본을 웹 주소로 공개합니다. Netlify 연결은 <strong>처음 한 번만</strong> 하면, 그다음부터는 합칠 때마다 저절로 다시 배포됩니다.</p>
+<pre><code class="language-그림"> Claude Code ──[Create PR] 결재 올리기──▶ GitHub: 결재 요청서(PR) ──[Merge] 결재──▶ main ──(저절로)──▶ Netlify ──▶ 🌐 내 주소
+                               (가) 합치기 = 결재                              (나) 처음 한 번 연결
 </code></pre>
-<ol start="3">
-<li>이상한 점이 있으면 &quot;○○는 빼 줘&quot;, &quot;○○가 PRD와 달라, 고쳐 줘&quot;로 이어서 지시합니다.</li>
-<li><strong>화면 보기</strong>는 5단계에서 배포한 뒤 휴대폰으로 합니다.</li>
-</ol>
-</section><section class="do do-h2"><p class="do-tag"><span>✋ 실습</span> 약 15분 · 직접 해 보는 부분</p><h2>5단계: 합치고 배포하기 (15분)</h2>
+<h3>(가) 합치기 = 결재 (5분)</h3>
+<p><strong>PR</strong>(풀 리퀘스트)은 &quot;연습장의 내용을 원본에 합쳐도 될까요?&quot;라는 <strong>결재 요청서</strong>입니다. 영어 버튼 두 개만 기억하면 됩니다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>버튼</th>
+<th>어디에</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>[Create PR]</strong></td>
+<td>Claude Code <strong>채팅 옆 패널의 Changes(변경 사항) 카드</strong></td>
+<td>결재 요청서를 <strong>올리기</strong> (상신)</td>
+</tr>
+<tr>
+<td><strong>[Merge pull request]</strong></td>
+<td>GitHub 화면</td>
+<td>결재하기 (원본에 합치기)</td>
+</tr>
+</tbody></table></div>
 <ol>
-<li><strong>합치기 (버튼 두 번):</strong> Claude Code 화면의 <strong>[PR 만들기]</strong>(Create PR) → 열린 GitHub 화면에서 초록 버튼 <strong>[Merge pull request]</strong> → <strong>[Confirm merge]</strong><ul>
-<li>PR(풀 리퀘스트)은 &quot;연습장의 내용을 원본에 합쳐도 될까요?&quot;라는 <strong>결재 요청서</strong>입니다. 합치기를 누르는 것이 <strong>결재</strong>입니다.</li>
+<li><strong>결재 올리기:</strong> Claude Code 화면에서 <strong>채팅 옆 패널</strong>에 있는 <strong>Changes</strong>(변경 사항) 카드를 찾습니다. <code>+120 -0</code> 처럼 바뀐 줄 수가 적힌 카드입니다. 그 카드의 <strong>[Create PR]</strong> 을 누르면 결재 요청서(PR)가 제목·설명까지 채워져 바로 만들어집니다.<ul>
+<li><strong>채팅 옆 패널이 안 보이면:</strong> 화면 맨 위 세션 제목 줄의 <strong>패널 보기 아이콘</strong>(Show session rail) 또는 <strong>⋮</strong> 메뉴에서 켭니다.</li>
+<li><strong>그래도 못 찾겠으면:</strong> 채팅창에 <code>결재 요청서(PR)를 만들어 주고 주소를 알려 줘</code> 라고 보내도 됩니다.</li>
 </ul>
 </li>
-<li>Netlify에서 <strong>[Add new site] → [Import an existing project]</strong> → <strong>GitHub</strong> 선택<ul>
-<li>처음이면 GitHub에서 <strong>Netlify에게 출입 권한을 주는</strong> 화면(Install Netlify)이 나옵니다 → <strong>Only select repositories</strong> → <code>my-tool</code> <strong>하나만</strong> 선택 → <strong>[Install]</strong>. 이것도 PC에 까는 것이 아닙니다</li>
+<li>Changes 카드에 생긴 결재 요청서(PR) 제목이나, Claude가 알려 준 주소를 누르면 GitHub 화면이 열립니다.</li>
+<li>아래로 내려 초록 버튼 <strong>[Merge pull request]</strong> → <strong>[Confirm merge]</strong></li>
+<li>보라색 <strong>Merged</strong> 표시가 보이면 끝입니다. 옆의 <strong>[Delete branch]</strong> 는 눌러도 되고 안 눌러도 됩니다(다 쓴 연습장 지우기).</li>
+</ol>
+<h3>(나) Netlify에 연결하기 (처음 한 번, 10분)</h3>
+<ol>
+<li><a class="site" href="https://app.netlify.com/" target="_blank" rel="noopener"><code>app.netlify.com</code></a> → <strong>[Sign up]</strong> → <strong>GitHub</strong> 로 가입합니다. (이미 GitHub에 로그인돼 있어 가장 빠릅니다)<ul>
+<li>가입 질문(무엇에 쓸지, 팀 이름 등)이 나오면 아무거나 고르거나 <strong>Skip</strong> 합니다. 요금제를 물으면 <strong>Free</strong>(무료). 카드는 넣지 않습니다.</li>
 </ul>
 </li>
-<li>목록에서 <code>my-tool</code> → 설정은 <strong>비워 둔 채로</strong> (Build command 비움, Publish directory 비움) → <strong>[Deploy]</strong></li>
-<li>주소 이름 바꾸기 (모듈 10의 3번): 예) <code>my-tool-hong</code> → <code>https://my-tool-hong.netlify.app</code></li>
-<li>그 주소를 QR로 만들어 <strong>내 휴대폰</strong>으로 열기 (모듈 10의 4번)</li>
-<li><strong>화면으로 확인:</strong> PRD 7번 성공 기준 중 <strong>3개</strong>를 휴대폰에서 직접 해 봅니다. 안 되는 것이 있으면 Claude Code에 &quot;○○가 안 돼, 고쳐 줘&quot; → 다시 합치기 → 1~2분 뒤 같은 주소에 반영</li>
+<li><strong>[Add new project]</strong>(또는 Add new site) → <strong>[Import an existing project]</strong> → <strong>GitHub</strong></li>
+<li>GitHub에서 <strong>Netlify에게 출입 권한을 주는</strong> 화면(Install Netlify)이 나옵니다 → <strong>Only select repositories</strong> → <code>my-tool</code> <strong>하나만</strong> 선택 → <strong>[Install]</strong>. 이것도 PC에 까는 것이 아닙니다.</li>
+<li>목록에서 <code>my-tool</code> 을 고르고, 설정은 <strong>아무것도 바꾸지 않은 채</strong> 맨 아래 <strong>[Deploy my-tool]</strong>(또는 Deploy) 를 누릅니다.</li>
+<li>1분쯤 지나 초록색 <strong>Published</strong> 가 보이면, 위쪽의 <code>○○○.netlify.app</code> 주소를 눌러 PC에서 내 화면이 열리는지 봅니다.</li>
+<li>주소 이름 바꾸기: <strong>Project configuration</strong>(또는 Site configuration) → <strong>Change project name</strong> → 예) <code>run-log-hong</code> → <code>https://run-log-hong.netlify.app</code> (이미 있는 이름이면 뒤에 숫자를 붙입니다)</li>
 </ol>
-<pre><code class="language-그림"> 내 PRD ──▶ Claude Code ──▶ 브랜치 ──(검토)──▶ 합치기(Merge) ──▶ main ──▶ Netlify ──▶ 📱 내 화면
-</code></pre>
 <blockquote>
-<p>⚠️ <strong>Netlify 연결이 막히면:</strong> GitHub <code>my-tool</code> 저장소에서 <code>index.html</code>(B는 <code>data.csv</code> 도)을 내려받아 <code>my-tool</code> 폴더에 넣고, 모듈 10처럼 <code>my-tool</code> 폴더째 끌어다 놓습니다.</p>
+<p>⚠️ <strong>배포한 주소는 누구나 열 수 있습니다.</strong> 저장소가 비공개여도 마찬가지입니다. 화면에 실제 이름·연락처·내부 자료가 없는지 한 번 더 봅니다.</p>
 </blockquote>
 <blockquote>
-<p>💡 모듈 10에서는 폴더를 손으로 끌어다 놓았습니다. 이제는 Netlify가 GitHub 창고를 지켜보다가 <code>main</code> 이 바뀌면 <strong>저절로 다시 배포</strong>합니다.</p>
-</blockquote>
-<details class="later later-h2"><summary><span class="later-tag">과정 뒤에 더 해 보기</span> 더 해 보기 (수업 뒤): 합치기 전에 미리보기로 확인</summary>
-<p>이제 저장소가 Netlify에 연결되어 있으니, 합치기 전에 <strong>미리보기(Deploy Preview) 주소</strong>로 먼저 확인할 수 있습니다.</p>
+<p>⚠️ <strong>Netlify 연결이 막히면:</strong> GitHub <code>my-tool</code> 저장소에서 <code>index.html</code> 을 눌러 <strong>[Download raw file]</strong>(⬇ 아이콘)로 내려받아 <code>my-tool</code> 폴더에 넣고, Netlify에 <strong>로그인한 상태에서</strong> <a class="site" href="https://app.netlify.com/drop" target="_blank" rel="noopener"><code>app.netlify.com/drop</code></a> 에 폴더째 끌어다 놓습니다. 로그인하지 않고 올리면 1시간 뒤 사라집니다. 이 방법은 ⑨부터 고칠 때마다 다시 끌어다 놓아야 합니다.</p>
+</blockquote></section>
+<hr>
+<section class="do do-h2"><p class="do-tag"><span>✋ 실습</span> 약 10분 · 직접 해 보는 부분</p><h2>⑧ 휴대폰으로 시험하기 (9교시 시작, 10분)</h2>
+<p>⑥에서 Claude가 &quot;통과&quot;라고 한 것을 <strong>내 손으로</strong> 확인하는 시간입니다. 여기서 찾은 고칠 점이 ⑨의 재료가 됩니다.</p>
+<p><strong>준비 (2분)</strong></p>
 <ol>
-<li>Claude Code에 수정 하나를 지시: 예) &quot;제목 아래에 사용 방법을 한 줄로 넣어 줘&quot;, &quot;버튼 색을 소방 적색으로&quot;</li>
-<li>Claude Code 화면에서 <strong>PR 만들기</strong> → GitHub의 그 PR 화면에 Netlify가 남긴 <strong>Deploy Preview</strong> 링크(댓글 또는 아래쪽 확인 목록)를 눌러 미리보기 확인</li>
-<li>운영 주소(netlify.app)는 <strong>아직 그대로</strong>인지 확인 → 괜찮으면 합치기 → 1~2분 뒤 운영 주소에 반영</li>
+<li>PC에 <strong>성공 기준</strong>을 띄워 둡니다: GitHub <code>my-tool</code> 저장소 → <code>PRD.md</code> 를 눌러 <strong>성공 기준</strong> 부분을 봅니다. (⑥에서 Claude가 알려 준 &quot;꼭 눌러 봐야 할 곳 3군데&quot;도 함께 봅니다)</li>
+<li>내 배포 주소를 PC의 Chrome에서 열고, 페이지 빈 곳 오른쪽 클릭 → <strong>이 페이지의 QR 코드 생성</strong> → <strong>휴대폰 카메라</strong>로 찍어 엽니다. (메뉴 이름은 Chrome 버전에 따라 다를 수 있음)</li>
 </ol>
+<p><strong>혼자 시험 (4분)</strong>
+3. 성공 기준 3개를 휴대폰에서 <strong>하나씩 직접</strong> 해 보고, 되면 ○, 안 되면 ✕를 종이나 메모에 적습니다.
+4. 기록을 몇 개 넣은 뒤 <strong>브라우저를 닫았다가 다시 열어</strong> 봅니다. 기록이 남아 있어야 합니다.</p>
+<p><strong>짝과 바꿔 보기 (4분)</strong>
+5. 짝의 QR을 찍어 짝의 화면을 <strong>설명 없이</strong> 써 봅니다. 처음 쓰는 사람으로서 <strong>헷갈린 곳 한 가지</strong>를 짝에게 알려 줍니다. 내가 놓친 고칠 점은 대부분 여기서 나옵니다.
+6. 짝의 화면에 기록을 하나 넣어 봅니다. 그다음 짝이 <strong>자기 휴대폰</strong>으로 같은 주소를 열어 보면, 그 기록이 <strong>보이지 않습니다.</strong> 고장이 아닙니다. 기록이 <strong>각자의 휴대폰 브라우저에만</strong> 저장되기 때문입니다. 여러 사람이 같은 기록을 보려면 공용 장부(데이터베이스)가 필요합니다(과정 뒤 모듈 11).</p>
+<p><strong>고칠 점 정하기</strong>
+7. ✕ 표시한 것과 짝이 헷갈린 곳 중에서 <strong>고칠 점 3가지</strong>를 고릅니다. 바로 ⑨의 [바로 해 보기] 칸에 적습니다.</p>
+<blockquote>
+<p>💡 휴대폰 브라우저 메뉴의 <strong>홈 화면에 추가</strong>를 누르면 앱처럼 아이콘으로 열 수 있습니다. (선택)</p>
+</blockquote>
+</section><section class="do do-h2"><p class="do-tag"><span>✋ 실습</span> 약 25분 · 직접 해 보는 부분</p><h2>⑨ 고치기 v0.2: 미리보기로 확인하고 합치기 (9교시, 25분)</h2>
+<p>⑧에서 정한 고칠 점 3가지를 고칩니다. 이번에는 Netlify가 연결되어 있어서, <strong>결재하기 전에 미리보기 주소로 먼저 확인</strong>할 수 있습니다. 실제로 쓰는 주소(운영 주소)는 그대로 두고, 고친 결과만 따로 봅니다.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
 <th>주소</th>
+<th>모양</th>
 <th>무엇을 보여 주나</th>
 </tr>
 </thead>
 <tbody><tr>
 <td>미리보기 (Deploy Preview)</td>
-<td>아직 합치기 전, Claude가 고친 결과</td>
+<td><code>deploy-preview-숫자--내이름.netlify.app</code></td>
+<td>결재 전, Claude가 고친 결과. <strong>확인용</strong></td>
 </tr>
 <tr>
-<td>운영 (<code>○○.netlify.app</code>)</td>
-<td><code>main</code> 의 결과. 실제로 쓰는 주소</td>
+<td>운영</td>
+<td><code>내이름.netlify.app</code></td>
+<td>결재한 원본(<code>main</code>)의 결과. <strong>실제로 쓰는 주소</strong></td>
 </tr>
-</tbody></table></div></details></section>
+</tbody></table></div>
+<p><strong>1. 고칠 점 지시하기</strong>: ⑤에서 쓰던 Claude Code <strong>같은 대화</strong>에 보냅니다. 앞의 내용을 기억하고 있어서 가장 정확합니다.</p>
+<div class="lab" data-lab="fill" data-tpl="cc-fix"></div>
+
+<p>Claude가 고치는 동안(3~10분) 짝의 v0.1 화면을 한 번 더 써 봅니다.</p>
+<p><strong>2. 결재 올리기</strong>: 채팅 옆 패널 Changes 카드의 <strong>[Create PR]</strong> 을 누르고, 카드에 생긴 결재 요청서(PR)를 눌러 GitHub 화면을 엽니다.</p>
+<p><strong>3. 미리보기 주소 찾기</strong>: 1~2분 기다리면 결재 요청서 화면에 <strong>Netlify가 댓글</strong>(&quot;Deploy Preview … ready!&quot;)을 답니다. 댓글 안의 <strong>Deploy Preview 링크</strong>를 누르면 미리보기가 열립니다. 댓글에 <strong>휴대폰용 QR</strong>(Preview on mobile)이 있으면 그대로 찍어도 됩니다.</p>
+<p><strong>4. 휴대폰으로 확인</strong>: 미리보기 주소에서 고친 점 3가지가 됐는지 봅니다. 그리고 <strong>운영 주소는 아직 예전 그대로</strong>인지도 봅니다. 결재 전이라 바뀌지 않는 것이 맞습니다.</p>
+<p><strong>5. 결재하기</strong>: 괜찮으면 GitHub에서 <strong>[Merge pull request] → [Confirm merge]</strong>. 1~2분 뒤 휴대폰에서 운영 주소를 새로고침하면 v0.2가 보입니다. 안 되는 것이 있으면 결재하지 말고 1번으로 돌아가 &quot;○○가 아직 안 돼, 고쳐 줘&quot;라고 합니다.</p>
+<blockquote>
+<p>💡 <strong>내가 운영 주소에 넣어 둔 기록은 그대로 남습니다.</strong> 화면을 고쳐도 같은 주소의 브라우저 저장 공간은 유지됩니다. 1번 지시문의 &quot;이미 저장된 기록이 지워지지 않게&quot;가 그 약속입니다. 지워졌다면 &quot;v0.1에서 저장한 기록이 사라졌어, 저장 이름을 바꾸지 말고 고쳐 줘&quot;라고 합니다. (미리보기 주소는 다른 주소라서 거기에는 예전 기록이 보이지 않는 것이 정상입니다)</p>
+</blockquote>
+<blockquote>
+<p>⚠️ <strong>⑦에서 끌어다 놓기(Drop)로 올린 경우:</strong> 미리보기가 생기지 않습니다. 3~4번은 건너뛰고, 결재(5번)까지 한 뒤 GitHub에서 새 <code>index.html</code> 을 내려받아 Netlify에 다시 끌어다 놓습니다.</p>
+</blockquote>
+</section><section class="do do-h2"><p class="do-tag"><span>✋ 실습</span> 약 10분 · 직접 해 보는 부분</p><h2>⑩ 사용 설명과 PRD 정리 (9교시, 10분)</h2>
+<p>만든 것을 다른 사람에게 건넬 수 있게 정리합니다. 몇 달 뒤의 나도 &quot;다른 사람&quot;입니다. 끝나면 저장소에 세 가지가 남습니다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>파일</th>
+<th>무엇</th>
+<th>업무로 치면</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>PRD.md</code></td>
+<td>무엇을 왜 만들었나 + 변경 기록 + 다음에 할 것</td>
+<td>기획서와 개정 이력</td>
+</tr>
+<tr>
+<td><code>index.html</code></td>
+<td>화면 그 자체</td>
+<td>결과물</td>
+</tr>
+<tr>
+<td><code>README.md</code></td>
+<td>쓰는 법</td>
+<td>사용 설명서</td>
+</tr>
+</tbody></table></div>
+<p>이 셋이 있으면 언제든 같은 방법으로 v0.3을 만들 수 있습니다.</p>
+<p><strong>1. 설명서와 PRD 정리 지시 (3분)</strong>: Claude Code의 같은 대화에 보냅니다. 배포 주소는 Claude가 모르므로 직접 적어 줍니다.</p>
+<div class="lab" data-lab="fill" data-tpl="cc-readme"></div>
+
+<p><strong>2. 결재 (3분)</strong>: 채팅 옆 패널 Changes 카드의 <strong>[Create PR]</strong> → GitHub에서 <strong>[Merge pull request] → [Confirm merge]</strong>. 문서만 바뀌므로 화면은 그대로입니다.</p>
+<p><strong>3. 확인 (2분)</strong>: GitHub <code>my-tool</code> 저장소 첫 화면을 엽니다. 파일 목록 아래에 <strong>README가 사용 설명서로 펼쳐져</strong> 보이면 완료입니다. <code>PRD.md</code> 를 눌러 맨 아래 <strong>변경 기록</strong>(v0.2)과 <strong>다음에 할 것</strong>도 봅니다.</p>
+<p><strong>4. 발표 한 줄 준비 (2분)</strong>: 10교시 결과 공유에서 말할 한 줄을 적어 둡니다.</p>
+<blockquote>
+<p>&quot;나는 <strong>(무엇)</strong> 을 만들어 <strong>(어디에)</strong> 쓴다. 업무에서는 <strong>(무엇)</strong> 에 같은 방법을 쓰겠다.&quot;</p>
+</blockquote>
+<blockquote>
+<p>💡 GitHub 저장소와 Netlify 주소는 <strong>내 개인 계정</strong>이라 Team 사용 기간이 끝나도 남습니다. 내 업무 폴더에도 보관하려면 저장소 첫 화면의 초록 <strong>[Code] → [Download ZIP]</strong> 으로 세 파일을 한꺼번에 내려받습니다.</p>
+</blockquote></section>
 <hr>
-<h2>마무리: 꾸준히 하면 업무 자동화까지</h2>
-<p>이틀 동안 사다리를 다섯 칸 올라왔습니다. 마지막 칸은 <strong>정해진 때 저절로 돌아가게</strong> 하는 것입니다.</p>
-<pre><code class="language-그림">① 잘 시키기      6하원칙 프롬프트                       (03)
-② 자료 맡기기    프로젝트 · MD 파일                     (03 · 05)
-③ 방법 맡기기    스킬 = 업무 매뉴얼                     (06)
-④ 클릭 맡기기    AI 브라우저 · 루틴                     (08)
-⑤ 내 도구 만들기 웹 화면 만들고 배포                   (07 · 09 · 10 · 12)  ← 오늘 여기까지
-⑥ 저절로 돌아가게 정해진 때 자동 실행, 여러 사람 자료 모으기  (다음 단계)
-</code></pre>
-<ul>
-<li>한 번에 다 하지 않아도 됩니다. <strong>일주일에 한 번, 내 업무 하나</strong>에 한 칸씩 써 보는 것이 가장 빠릅니다. 한 주에 30분이면 됩니다.</li>
+<h2>부록: 공공데이터로 하기 (관심사가 없을 때)</h2>
+<p>관심사를 정하지 못했거나 PRD 인터뷰가 잘 안 풀리면, 공개된 <strong>소방 통계 파일</strong>로 한눈에 보는 현황 화면을 만듭니다. <strong>②·③만 아래로 바꾸고, ④(계획 확인)부터는 똑같이</strong> 합니다. PRD는 Claude가 자료를 보고 초안을 써 줍니다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>구분</th>
+<th>파일 (공공데이터포털에서 이 이름으로 검색)</th>
+<th>만들어 볼 화면</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>기본</strong></td>
+<td>소방청_화재인명피해 지역별 성별 현황</td>
+<td>시도별 사상자 막대그래프, 전국 평균보다 많은 지역 강조</td>
+</tr>
+<tr>
+<td>대안</td>
+<td>소방청_가스누출(폭발) 화재 발생 현황</td>
+<td>연도·장소별 건수, 많은 장소 순위</td>
+</tr>
+</tbody></table></div>
+<p><strong>② 대신: 자료 받아 저장소에 올리기 (10분)</strong></p>
+<ol>
+<li><code>data.go.kr</code> 에서 위 파일 이름으로 검색 → <strong>파일데이터</strong> 탭 → 파일을 눌러 <strong>[다운로드]</strong>. 목록 화면에 적힌 <strong>수정일(기준일)</strong> 을 메모해 둡니다.<ul>
+<li>검색해도 안 나오면 &quot;소방청 화재&quot;로 검색해 비슷한 파일을 고릅니다. 로그인을 요구하면 강사가 받아 둔 파일을 씁니다.</li>
 </ul>
+</li>
+<li>받은 파일 이름을 <code>data.csv</code> 로 바꿉니다. 탐색기 <strong>보기 → 표시 → 파일 확장명</strong>(Windows 10은 <strong>보기 → 파일 확장명</strong>)을 켜 두어야 <code>data.csv.csv</code> 가 되지 않습니다.</li>
+<li>GitHub <code>my-tool</code> 저장소 → <strong>[Add file] → [Upload files]</strong> → <code>data.csv</code> 를 끌어다 놓기 → <strong>[Commit changes]</strong>. CSV는 채팅창에 붙여넣기에 커서 이 방법으로 올립니다.</li>
+</ol>
+<p><strong>③ 대신: 자료 보고 PRD 초안과 계획 받기 (5분)</strong>: 아래 지시문을 Claude Code에 보냅니다. Claude가 자료를 살펴보고 <strong>PRD.md 초안</strong>(성공 기준 3개 포함)을 저장한 뒤, 계획만 알려 주고 멈춥니다. 그다음은 ④부터 같습니다. 단, ⑤의 만들기 지시문에서 <strong>&quot;예시 기록&quot; 줄과 &quot;기록은 이 브라우저에만&quot; 줄은 지우고</strong> 보냅니다(이 화면은 기록을 받지 않고 data.csv를 보여 주기만 하므로).</p>
+<div class="lab" data-lab="fill" data-tpl="cc-data"></div>
+
+<blockquote>
+<p>💡 공공데이터는 누구나 쓸 수 있게 공개된 자료라 배포해도 됩니다. 대신 화면 아래에 <strong>출처(공공데이터포털, 제공기관, 기준일)</strong> 를 꼭 적습니다. 숫자가 맞는지는 ⑥에서 Claude에게, ⑧에서 엑셀로 연 원본과 <strong>직접 하나 이상</strong> 대조합니다.</p>
+</blockquote>
+<h2>자주 막히는 곳</h2>
+<p>단계 순서대로 정리했습니다. 막히면 먼저 <strong>옆 사람</strong>에게, 그다음 손을 들어 주세요.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>단계</th>
+<th>상황</th>
+<th>해결</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>①</td>
+<td><a class="site" href="https://claude.ai/code" target="_blank" rel="noopener"><code>claude.ai/code</code></a> 에서 &quot;Claude Code isn&#39;t available&quot;</td>
+<td>왼쪽 아래가 <strong>Team</strong> 계정인지 확인. 개인 계정이면 <strong>Switch organization</strong> 으로 Team으로 바꿉니다</td>
+</tr>
+<tr>
+<td>①</td>
+<td>&quot;GitHub access is required…&quot;만 보이고 연결 버튼이 없음</td>
+<td>강사(관리자)가 <strong>조직 설정 → Connectors</strong> 에서 GitHub 연결을 켜야 합니다. 손을 들어 주세요</td>
+</tr>
+<tr>
+<td>①</td>
+<td>처음 들어갔더니 <strong>Create your first cloud environment</strong> 화면</td>
+<td>이름과 설정을 <strong>그대로 두고</strong> <strong>[Create &amp; finish]</strong></td>
+</tr>
+<tr>
+<td>①</td>
+<td>GitHub 로그인 때 <strong>인증 코드</strong>를 물음</td>
+<td>새 PC라서 그렇습니다. 휴대폰 메일 앱에서 GitHub가 보낸 코드를 확인해 입력</td>
+</tr>
+<tr>
+<td>①</td>
+<td>저장소 목록에 <code>my-tool</code> 이 없음</td>
+<td>Claude에게 출입 권한을 안 준 것입니다. <code>github.com/settings/installations</code> → <strong>Claude</strong> 옆 <strong>[Configure]</strong> → <strong>Repository access</strong> 에 <code>my-tool</code> 추가 → <strong>[Save]</strong></td>
+</tr>
+<tr>
+<td>①</td>
+<td>Claude가 저장소가 비었다고 함</td>
+<td>저장소를 만들 때 <strong>Add a README file</strong> 을 체크하지 않은 것. GitHub 저장소 화면의 <strong>[Add a README]</strong> 로 하나 만들고 다시</td>
+</tr>
+<tr>
+<td>②</td>
+<td>인터뷰가 끝나지 않음</td>
+<td>&quot;지금까지 답한 것으로 PRD 정리해 줘&quot;</td>
+</tr>
+<tr>
+<td>③</td>
+<td>Claude가 PRD.md를 저장하지 않고 계획만 씀</td>
+<td>&quot;아까 붙여넣은 PRD를 PRD.md로 저장하고 커밋해 줘&quot;</td>
+</tr>
+<tr>
+<td>③</td>
+<td>붙여넣은 PRD가 잘림</td>
+<td>두 번에 나눠 보내거나, GitHub <code>my-tool</code> → <strong>[Add file] → [Upload files]</strong> 로 <code>PRD.md</code> 를 직접 올린 뒤 &quot;PRD.md를 읽고 계획을 알려 줘&quot;</td>
+</tr>
+<tr>
+<td>④</td>
+<td>계획 없이 바로 만들어 버림</td>
+<td>괜찮습니다. ⑥에서 똑같이 검토합니다</td>
+</tr>
+<tr>
+<td>⑤</td>
+<td>오래 멈춘 것 같음</td>
+<td>5분은 기다립니다. 그래도 그대로면 &quot;어디까지 했는지 알려 주고 계속해 줘&quot;</td>
+</tr>
+<tr>
+<td>⑤</td>
+<td>사용량 한도 안내가 뜸</td>
+<td>여럿이 동시에 쓰면 생깁니다. 안내된 시간만큼 쉬었다가 &quot;계속해 줘&quot;</td>
+</tr>
+<tr>
+<td>⑤</td>
+<td>여러 파일을 만들었음</td>
+<td>결재하지 말고 &quot;index.html 하나로 다시 만들어 줘&quot;</td>
+</tr>
+<tr>
+<td>⑥</td>
+<td>화면이 PRD와 다름</td>
+<td>&quot;PRD.md의 성공 기준 ○번을 &#39;○○&#39;로 고치고, 그에 맞게 화면도 고쳐 줘&quot;</td>
+</tr>
+<tr>
+<td>⑦</td>
+<td><strong>[Create PR]</strong> 이 안 보임</td>
+<td>채팅 옆 패널을 켭니다(세션 제목 줄의 패널 아이콘 또는 ⋮). 그래도 없으면 &quot;결재 요청서(PR)를 만들어 주고 주소를 알려 줘&quot;</td>
+</tr>
+<tr>
+<td>⑦</td>
+<td>Netlify 목록에 <code>my-tool</code> 이 없음</td>
+<td>Netlify에 출입 권한을 안 준 것입니다. 목록 아래 <strong>Configure the Netlify app on GitHub</strong> → <code>my-tool</code> 추가</td>
+</tr>
+<tr>
+<td>⑦</td>
+<td>배포 주소를 열면 <strong>Page not found</strong></td>
+<td><code>index.html</code> 이 저장소 <strong>맨 위</strong>에 있지 않은 것. &quot;index.html을 저장소 맨 위로 옮겨 줘&quot; → 결재</td>
+</tr>
+<tr>
+<td>⑦</td>
+<td>주소 이름이 이미 있다고 함</td>
+<td>뒤에 숫자나 이니셜을 붙입니다. 예) <code>run-log-hong2</code></td>
+</tr>
+<tr>
+<td>⑦</td>
+<td>Drop으로 올린 화면이 사라짐</td>
+<td>로그인하지 않고 올리면 1시간 뒤 사라집니다. Netlify에 <strong>로그인한 뒤</strong> 다시 끌어다 놓기</td>
+</tr>
+<tr>
+<td>⑧</td>
+<td>QR 메뉴가 안 보임</td>
+<td>주소를 휴대폰 브라우저에 직접 입력하거나, PC 메신저로 내게 보내 휴대폰에서 엽니다</td>
+</tr>
+<tr>
+<td>⑧⑨</td>
+<td>결재했는데 운영 주소가 그대로</td>
+<td>1~2분 뒤 휴대폰에서 <strong>새로고침</strong>. 그래도 그대로면 Netlify <strong>Deploys</strong> 에서 배포가 끝났는지(초록 Published) 확인</td>
+</tr>
+<tr>
+<td>⑨</td>
+<td>미리보기 주소가 안 보임</td>
+<td>결재 요청서 화면 아래 확인 목록이 끝날 때까지 1~2분. Netlify <strong>Deploys</strong> 에도 &quot;Deploy Preview&quot;로 보임</td>
+</tr>
+<tr>
+<td>⑨</td>
+<td>고쳤더니 휴대폰 기록이 사라짐</td>
+<td>&quot;v0.1에서 저장한 기록이 사라졌어. 저장 이름을 바꾸지 말고 고쳐 줘&quot;</td>
+</tr>
+<tr>
+<td>⑨</td>
+<td>잘못 결재했음</td>
+<td>급하면 Netlify <strong>Deploys</strong> → 이전 배포 → <strong>[Publish deploy]</strong> 로 즉시 되돌립니다. 그다음 GitHub의 그 결재 요청서 화면에서 <strong>[Revert]</strong> → 새로 생긴 요청서를 결재</td>
+</tr>
+<tr>
+<td>부록</td>
+<td>한글이 깨짐</td>
+<td>&quot;data.csv가 EUC-KR이야. 한글이 깨지지 않게 다시 읽어 줘&quot;</td>
+</tr>
+<tr>
+<td>부록</td>
+<td>화면에 데이터가 안 나옴</td>
+<td><code>data.csv</code> 가 <code>index.html</code> 과 같은 곳(저장소 맨 위)에 있는지, 파일 이름이 정확히 <code>data.csv</code> 인지 확인</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2>마무리 (10교시): 결과 공유와 다음 걸음</h2>
+<p>10교시는 아래 순서로 진행합니다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>순서</th>
+<th>시간</th>
+<th>할 일</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>2분</td>
+<td>처음 질문, 다시</td>
+</tr>
+<tr>
+<td>2</td>
+<td>20분</td>
+<td>결과 공유: 한 사람씩 한 줄 + 휴대폰 화면</td>
+</tr>
+<tr>
+<td>3</td>
+<td>10분</td>
+<td>관심사에서 업무로, 다음 4주 계획</td>
+</tr>
+<tr>
+<td>4</td>
+<td>10분</td>
+<td>과정 평가 (강사가 질문지로 묻습니다)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>8분</td>
+<td>끝나기 전에: 사용 기간과 저장</td>
+</tr>
+</tbody></table></div>
+<h3>1. 처음 질문, 다시 (2분)</h3>
+<p>첫날 1교시에 물었던 세 문장입니다. 지금은 어떤가요?</p>
+<p>① <strong>AI는 검색을 조금 편하게 해 주는 것</strong>이다<br>② <strong>프로그램은 개발자만</strong> 만든다<br>③ 나는 <strong>컴퓨터를 잘 못해서</strong> 어렵다</p>
+<h3>2. 결과 공유 (20분)</h3>
+<p>⑩에서 준비한 한 줄로 시작하고, 휴대폰으로 내 화면을 보여 줍니다(1분씩).</p>
+<blockquote>
+<p>&quot;나는 <strong>(무엇)</strong> 을 만들어 <strong>(어디에)</strong> 쓴다. 업무에서는 <strong>(무엇)</strong> 에 같은 방법을 쓰겠다.&quot;<br>예) &quot;나는 등산 기록 화면을 만들어 이번 달 산행 횟수를 본다. 업무에서는 내가 관리하는 교육 장비 점검표를 같은 방법으로 만들겠다.&quot;</p>
+</blockquote>
+<h3>3. 관심사에서 업무로 (10분)</h3>
+<p>오늘은 관심사로 했지만 <strong>순서는 업무에서도 똑같습니다.</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>오늘 해 본 것</th>
+<th>업무에서는</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>관심사 PRD 인터뷰 (②)</td>
+<td>업무 도구 기획서, 개선 제안서</td>
+</tr>
+<tr>
+<td>PRD를 저장소에 파일로 남김 (③)</td>
+<td>기획서를 한곳에 두고 고친 기록 남기기</td>
+</tr>
+<tr>
+<td>계획 먼저 받기 (③④)</td>
+<td>기안 전 방향 보고</td>
+</tr>
+<tr>
+<td>AI가 한 일 검토 (⑥)</td>
+<td>결재 전 검토</td>
+</tr>
+<tr>
+<td>결재 올리기 · 결재 (⑦)</td>
+<td>상신 · 결재</td>
+</tr>
+<tr>
+<td>휴대폰으로 성공 기준 시험 (⑧)</td>
+<td>시범 운영과 점검표</td>
+</tr>
+<tr>
+<td>짝이 써 보고 고칠 점 (⑧⑨)</td>
+<td>동료 의견 받아 개선</td>
+</tr>
+<tr>
+<td>기록이 내 휴대폰에만 남음 (⑧)</td>
+<td>회신 취합이 번거로운 이유, 공용 시스템(백엔드)이 필요한 때</td>
+</tr>
+</tbody></table></div>
+<p>이틀 동안 <strong>업무 자동화 사다리</strong>를 다섯 칸 올라왔습니다.</p>
+<pre><code class="language-그림">① 잘 시키기      6하원칙 프롬프트                         (03)
+② 자료 맡기기    프로젝트 · MD 파일                       (03 · 05)
+③ 방법 맡기기    스킬 = 업무 매뉴얼                       (06)
+④ 클릭 맡기기    AI 브라우저 · 루틴                       (08)
+⑤ 내 도구 만들기 PRD → Claude Code → 검토 → 배포         (07 · 12)  ← 오늘 여기까지
+⑥ 저절로 돌아가게 여러 사람 자료 모으기(백엔드), 정해진 때 자동 실행  (다음 단계)
+</code></pre>
+<p>여는 이야기의 <strong>여행길 도우미</strong>는 ⑥에 한 발 더 간 모습입니다. 날씨·주차처럼 실시간 정보는 서버와 공공데이터 API로 가져옵니다.</p>
+<p><strong>다음 4주 계획</strong>: 한 번에 다 하지 않아도 됩니다. <strong>일주일에 한 번, 30분</strong>이면 됩니다. <strong>Claude Code는 Team 사용 기간(11. 16.경까지)에만 쓸 수 있으므로</strong>, 내 도구 만들기를 첫 주에 합니다.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -278,141 +807,66 @@
 </tr>
 </thead>
 <tbody><tr>
-<td>1주</td>
-<td>①② 잘 시키기 · 자료 맡기기</td>
-<td>내 업무 <strong>프로젝트</strong>를 만들어 규정·양식을 넣고, 업무 질문을 그 안에서 하기</td>
+<td>1주 (Team 기간 안)</td>
+<td>⑤ 내 도구 만들기</td>
+<td>오늘 화면을 PRD의 &quot;다음에 할 것&quot;으로 <strong>v0.3</strong> 만들기, 또는 같은 순서로 <strong>업무 화면</strong> 하나를 PRD부터 만들어 동료 1명에게 써 보게 하기</td>
 <td>□</td>
 </tr>
 <tr>
 <td>2주</td>
+<td>①② 잘 시키기 · 자료 맡기기</td>
+<td>내 업무 <strong>프로젝트</strong>에 규정·양식을 넣고, 업무 질문을 그 안에서 하기</td>
+<td>□</td>
+</tr>
+<tr>
+<td>3주</td>
 <td>③ 방법 맡기기</td>
 <td><strong>내 업무 스킬</strong>을 실제 문서에 3번 쓰고, 고칠 점을 반영해 다시 올리기</td>
 <td>□</td>
 </tr>
 <tr>
-<td>3주</td>
+<td>4주</td>
 <td>④ 클릭 맡기기</td>
 <td>매주 반복하는 웹 확인 작업 하나를 <strong>AI 브라우저 루틴</strong>으로 만들기</td>
 <td>□</td>
 </tr>
-<tr>
-<td>4주</td>
-<td>⑤ 내 도구 만들기</td>
-<td><strong>내 화면</strong>을 Claude Code로 한 번 더 고쳐 동료 1명에게 써 보게 하기</td>
-<td>□</td>
-</tr>
 </tbody></table></div>
-<ul>
-<li>처음에는 AI가 만든 것을 <strong>내가 확인하고 승인</strong>하는 습관이 가장 중요합니다. 오늘 12에서 한 것처럼요.</li>
-<li>여는 이야기의 <strong>여행길 도우미</strong>는 한 칸 더 간 모습입니다. 날씨·주차처럼 <strong>실시간 정보</strong>가 필요하면 서버와 공공데이터 API(기상청, 한국교통안전공단)를 씁니다. 오늘 만든 화면(기록은 내 브라우저에만)의 다음 단계입니다.</li>
-</ul>
-<h3>처음 질문, 다시 (10교시 시작, 2분)</h3>
-<p>첫날 1교시에 물었던 세 문장입니다. 지금은 어떤가요?</p>
-<p>① <strong>AI는 검색을 조금 편하게 해 주는 것</strong>이다<br>② <strong>프로그램은 개발자만</strong> 만든다<br>③ 나는 <strong>컴퓨터를 잘 못해서</strong> 어렵다</p>
-<p>결과 공유는 한 사람씩 <strong>&quot;나는 ○○를 만들어 ○○에 쓴다&quot;</strong> 한 줄로 시작합니다. 예) &quot;나는 교육 장비 대여 대장을 만들어 반납 늦은 장비를 찾는 데 쓴다.&quot;</p>
-<h3>여행 담당에서 업무 담당으로</h3>
-<p>이틀 동안 우리 집 여행 담당으로 해 본 것은 그대로 업무에 옮겨집니다. <strong>다음 주에 쓸 한 가지</strong>를 골라 적어 보세요.</p>
+<h3>4. 과정 평가 (10분)</h3>
+<p>강사가 질문지로 묻고, 둘러앉아 답합니다. 좋았던 것, 어려웠던 것, 시간이 모자랐던 교시를 솔직하게 말해 주세요. 2차 교육을 고치는 데 그대로 씁니다.</p>
+<h3>5. 끝나기 전에: 사용 기간과 저장 (8분)</h3>
 <div class="table-wrap"><table>
 <thead>
 <tr>
-<th>오늘 해 본 것</th>
-<th>업무에서는</th>
+<th>무엇</th>
+<th>언제까지</th>
+<th>할 일</th>
 </tr>
 </thead>
 <tbody><tr>
-<td>가족 조건을 넣은 일정 요청 (03)</td>
-<td>대상·날짜·조건을 넣은 안내문, 공문 초안</td>
+<td>Claude Team (대화·프로젝트·Claude Code)</td>
+<td>초대받은 날부터 약 2주 (<strong>11. 16.경</strong>)</td>
+<td>끝나기 3일 전에 저장 안내를 한 번 더 드립니다. 그 전에 <strong>내 PRD, 스킬 ZIP, 결과물</strong>을 내 업무 폴더에 저장</td>
 </tr>
 <tr>
-<td>관광지 자료·후기 요약 (03 · 07)</td>
-<td>규정·공문·회의 자료 요약</td>
+<td>GitHub 저장소 · Netlify 주소</td>
+<td><strong>계속</strong> (내 개인 계정)</td>
+<td>그대로 남습니다. 업무 폴더에도 두려면 저장소의 <strong>[Code] → [Download ZIP]</strong></td>
 </tr>
 <tr>
-<td>&quot;다 같이&quot;에서 빠진 할머니·아이 (05)</td>
-<td>교육생·교관·직원처럼 <strong>대상 구분</strong></td>
-</tr>
-<tr>
-<td>여행 일정표 스킬 (06)</td>
-<td>교육 일정표, 출장 계획, 주간보고 양식</td>
-</tr>
-<tr>
-<td>축제·날씨 찾기 루틴 (08)</td>
-<td>공개 공지 확인, 자료 내려받기</td>
-</tr>
-<tr>
-<td>준비물 체크리스트 화면 (07 · 09 · 10)</td>
-<td>행사·교육 준비 체크리스트</td>
-</tr>
-<tr>
-<td>가족 단톡방에 링크 공유 (10)</td>
-<td>부서 안내 페이지</td>
-</tr>
-<tr>
-<td>각자 체크하면 흩어짐 (10)</td>
-<td>회신 취합이 번거로운 이유</td>
-</tr>
-</tbody></table></div>
-<h2>끝나기 전에: Team 사용 기간과 저장 (2분)</h2>
-<ul>
-<li><strong>Team 사용 기간</strong>은 초대받은 날부터 **약 2주(11. 16.경까지)**입니다. 끝나기 3일 전에 저장 안내를 한 번 더 드립니다.</li>
-<li>그 전에 <strong>내 PRD(.md), 스킬 ZIP, 결과물</strong>을 내 업무 폴더에 저장해 두세요. Team 안의 대화와 프로젝트는 끝나면 열 수 없습니다.</li>
-<li><strong>GitHub 저장소와 Netlify 주소</strong>는 내 개인 계정이라 그대로 남습니다. 끝난 뒤에도 같은 구글 계정으로 <strong>무료 Claude</strong>를 쓸 수 있습니다(스킬은 06의 &quot;무료 계정이라면&quot; 방법).</li>
-</ul>
-<h2>자주 막히는 곳</h2>
-<div class="table-wrap"><table>
-<thead>
-<tr>
-<th>상황</th>
-<th>해결</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><a class="site" href="https://claude.ai/code" target="_blank" rel="noopener"><code>claude.ai/code</code></a> 에 들어가지지 않음</td>
-<td>Team 화면이 맞는지 확인(왼쪽 아래 Team 이름). 맞으면 관리자 설정에서 Claude Code 허용 여부 확인. 행정망 차단이면 전산 담당자 문의</td>
-</tr>
-<tr>
-<td>저장소 목록에 <code>my-tool</code> 이 없음</td>
-<td>GitHub 앱 설정에서 해당 저장소 접근 허용 추가</td>
-</tr>
-<tr>
-<td>Claude가 시작하지 못하고 저장소가 비었다고 함</td>
-<td>저장소를 만들 때 <strong>Add a README file</strong> 을 체크하지 않은 것. GitHub에서 README를 하나 만들고 다시</td>
-</tr>
-<tr>
-<td>Claude가 여러 파일을 만듦</td>
-<td>지시문에 &quot;index.html 하나로&quot; 조건이 있는지 확인. 원치 않으면 합치지 않고 지시를 다시</td>
-</tr>
-<tr>
-<td>화면이 PRD와 다름</td>
-<td>PRD 7번 성공 기준을 구체적으로 고친 뒤 &quot;이 기준대로 다시 맞춰 줘&quot;</td>
-</tr>
-<tr>
-<td>(B) 한글이 깨져 보임</td>
-<td>&quot;data.csv가 EUC-KR이야. 한글이 깨지지 않게 다시 읽어 줘&quot;</td>
-</tr>
-<tr>
-<td>(B) 배포한 화면에 데이터가 안 나옴</td>
-<td><code>data.csv</code> 가 저장소 맨 위(index.html과 같은 곳)에 있는지, 파일 이름 대소문자가 같은지 확인</td>
-</tr>
-<tr>
-<td>Netlify 목록에 <code>my-tool</code> 이 없음</td>
-<td>Netlify GitHub 앱 설정(<strong>Configure the Netlify app on GitHub</strong>)에서 <code>my-tool</code> 접근 추가</td>
-</tr>
-<tr>
-<td>미리보기 주소가 안 보임</td>
-<td>PR 화면 아래 확인 목록이 끝날 때까지 1~2분 기다리기. Netlify 사이트 <strong>Deploys</strong> 에도 &quot;Deploy Preview&quot; 로 보임</td>
-</tr>
-<tr>
-<td>잘못 합쳤음</td>
-<td>Netlify <strong>Deploys</strong> 에서 이전 배포 → <strong>[Publish deploy]</strong> 로 즉시 되돌리고, GitHub에서 되돌리기(Revert)</td>
+<td>무료 Claude</td>
+<td><strong>계속</strong> (같은 구글 계정)</td>
+<td>대화·스킬은 무료로도 쓸 수 있습니다(스킬은 06의 &quot;무료 계정이라면&quot; 방법). <strong>Claude Code는 개인 유료 요금제가 필요</strong>합니다</td>
 </tr>
 </tbody></table></div>
 <h2>✅ 확인 질문 (인터뷰)</h2>
 <ol>
-<li>GitHub 앱에 <strong>저장소 하나만</strong> 허용하고 저장소를 <strong>비공개</strong>로 만든 이유는?</li>
-<li>AI에게 화면을 맡길 때 <strong>PRD</strong>가 하는 역할은?</li>
-<li>PR(합치기)이 결재와 닮은 점은?</li>
-<li>AI에게 맡긴 뒤에도 <strong>사람이 꼭 하는 두 가지</strong>는?, 휴대폰에서 성공 기준 확인)</li>
+<li>PRD를 대화로 건네고 끝내지 않고 <strong>저장소에 파일로</strong> 남기게 한 이유는?</li>
+<li>바로 만들게 하지 않고 <strong>계획을 먼저</strong> 받은 이유는?</li>
+<li>Claude가 준 성공 기준 표에 모두 &quot;통과&quot;라고 적혀 있으면 끝인가?</li>
+<li>PR이 결재 요청서와 닮은 점은?</li>
+<li>저장소가 비공개인데 배포 화면에 실제 연락처를 넣으면 안 되는 이유는?</li>
+<li>미리보기 주소와 운영 주소의 차이는?</li>
+<li>짝이 내 주소에서 넣은 기록이 내 휴대폰에는 보이지 않은 이유는?가 필요하다)</li>
 </ol>
 </article>
     <div class="pager"><a class="prev" href="m10.html"><span>← 이전</span>10 Netlify 배포</a><a class="next" href="prompts.html"><span>다음 →</span>프롬프트 모음</a></div>

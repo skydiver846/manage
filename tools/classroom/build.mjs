@@ -28,10 +28,10 @@ const MODULES = [
   ["06_스킬 만들기", "스킬 만들기", "1교시"],
   ["07_PRD로 결과물 만들기 (NotebookLM·생성형 AI)", "PRD로 결과물 만들기", "1교시"],
   ["08_AI 브라우저 Aside로 코딩 없이 업무 자동화", "AI 브라우저 Aside", "1교시"],
-  ["09_(심화) HTML·CSS·JavaScript로 준비물 화면 뜯어보기", "HTML · CSS · JS 맛보기", "20분"],
-  ["10_(심화) 프로토타입 배포", "Netlify 배포", "30분"],
+  ["09_(심화) HTML·CSS·JavaScript로 준비물 화면 뜯어보기", "HTML · CSS · JS 맛보기", "과정 뒤"],
+  ["10_(심화) 프로토타입 배포", "Netlify 배포", "과정 뒤"],
   ["11_(선택) Firebase로 공용 장부 연결", "Firebase 공용 장부 (선택)", "수업 외"],
-  ["12_(심화) Claude Code로 한 번에 만들고 배포하기", "Claude Code로 내 화면", "2교시"],
+  ["12_(심화) Claude Code로 한 번에 만들고 배포하기", "관심사 PRD → Claude Code로 내 화면", "7~9교시"],
 ].map(([file, short, time]) => { const num = parseInt(file, 10); return { file, short, time, num, page: `m${String(num).padStart(2, "0")}.html` }; });
 
 // 교육생이 내려받는 파일: [사이트 안 경로, 원본, 내려받을 때 이름, 설명]
@@ -43,6 +43,7 @@ const FILES = {
   opinions: ["files/경주 여행 후기_예시.md", "lecture/실습자료/경주 여행 후기_예시.md", "경주 여행 후기_예시.md", "경주 여행 후기 모음 (후기 요약 실습용)"],
   template: ["files/PRD 템플릿.md", "lecture/실습자료/PRD 템플릿.md", "PRD 템플릿.md", "빈 PRD 양식"],
   prompts: ["files/프롬프트 모음.md", "lecture/실습자료/프롬프트 모음.md", "프롬프트 모음.md", "프롬프트 모음 파일 (내 업무 폴더 99_프롬프트 보관용)"],
+  flow: ["files/흐름도.html", "lecture/실습자료/흐름도_내 화면이 웹 주소가 되기까지.html", "흐름도.html", "흐름도: 내 화면이 웹 주소가 되기까지 (발표용)"],
   skill: ["files/prd-interview.zip", null, "prd-interview.zip", "PRD 인터뷰 스킬 (Claude에 바로 올리는 ZIP)"],
   skillmd: ["files/SKILL.md", "lecture/실습자료/스킬/prd-interview/SKILL.md", "SKILL.md", "PRD 인터뷰 스킬 원본 SKILL.md"],
   step1: ["steps/1-html.html", "prototype-demo/steps/1-html.html", "1-html.html", "1단계 HTML (뼈대)"],
@@ -53,7 +54,7 @@ const FILES = {
   js10: ["files/JavaScript 10가지 (예시).html", "prototype-demo/examples/js10.html", "JavaScript 10가지 (예시).html", "JavaScript가 할 수 있는 일 10가지 예시"],
   final: ["prototype/index.html", "prototype-demo/index.html", "index.html", "여행 준비물 체크 완성본 (배포 실습용 index.html)"],
 };
-const MODULE_FILES = { 3: ["mine", "prd", "guide", "opinions"], 5: ["template", "prd"], 6: ["skill", "skillmd"], 7: ["prd", "guide", "opinions"], 9: ["step1", "step2", "step3", "final", "js10", "planner", "room3d"], 10: ["final"] };
+const MODULE_FILES = { 3: ["mine", "prd", "guide", "opinions"], 5: ["template", "prd"], 6: ["skill", "skillmd"], 7: ["prd", "guide", "opinions"], 9: ["step1", "step2", "step3", "final", "js10", "planner", "room3d"], 10: ["final"], 12: ["flow"] };
 
 const SITES = {
   "accounts.google.com/signup": "https://accounts.google.com/signup", "google.com": "https://www.google.com/",
@@ -110,6 +111,7 @@ function wikiTarget(raw) {
   if (name === "PRD 템플릿") return ["PRD 템플릿 파일", "file:template"];
   if (raw.startsWith("file:") && FILES[raw.slice(5)]) return [FILES[raw.slice(5)][3], raw];
   if (name === "프롬프트 모음") return ["프롬프트 모음", "prompts.html"];
+  if (name === "흐름도: 내 화면이 웹 주소가 되기까지") return ["흐름도: 내 화면이 웹 주소가 되기까지", "flow.html"];
   if (name === "SKILL") return ["스킬 예시 파일", "file:skillmd"];
   if (name === "지뢰찾기_화면.png") return ["지뢰찾기 화면 그림", "file:mine"];
   if (name === "사전 과제 안내") return ["사전 과제 안내", "prework.html"];
@@ -169,7 +171,7 @@ function nav(current) {
     <div class="group">${link("index.html", "처음 화면")}${SIGNUP_PAGE ? link("signup.html", SIGNUP_OPEN ? "교육 신청" : "교육 신청 안내") : ""}${link("prework.html", "사전 과제 안내")}</div>
     <div class="group"><h3>사전 강의 (수업 전)</h3>${mods(1, 2)}</div>
     <div class="group"><h3>본 강의</h3>${mods(3, 8)}</div>
-    <div class="group"><h3>심화 · 직접 만들기</h3>${mods(9, 10)}${mods(12, 12)}</div>
+    <div class="group"><h3>심화 · 직접 만들기</h3><a href="flow.html"${current === "flow.html" ? ' aria-current="page"' : ""}><span class="n">▶</span>흐름도: 웹 주소가 되기까지</a>${mods(9, 10)}${mods(12, 12)}</div>
     <div class="group"><h3>선택 자료 (수업 외)</h3>${mods(11, 11)}</div>
     <div class="group"><h3>자료</h3>${link("prompts.html", "프롬프트 모음")}${link("files.html", "실습 파일 내려받기")}</div>
   </nav>`;
@@ -209,10 +211,11 @@ ${body.includes('class="lab"') ? '<script src="assets/labs.js"></script>' : ""}
 
 // 모듈 머리: 큰 번호 배지 + 어디쯤인지(본 강의 진행 막대)
 function hero(m, title) {
-  const where = m.num <= 2 ? "사전 강의 · 수업 전" : OPTIONAL.has(m.num) ? "선택 자료 · 수업 외" : m.num <= 7 ? "1일차" : m.num === 8 ? "2일차" : "2일차 · 심화";
+  const later = m.num === 9 || m.num === 10;   // 1차 교육부터 과정 뒤 복습으로 돌림
+  const where = m.num <= 2 ? "사전 강의 · 수업 전" : OPTIONAL.has(m.num) ? "선택 자료 · 수업 외" : later ? "심화 · 과정 뒤 복습" : m.num <= 7 ? "1일차" : m.num === 8 ? "2일차" : "2일차";
   const k = SEQ.indexOf(m);
   const prog = k < 0 ? "" : `<div class="prog" aria-label="전체 ${SEQ.length}개 중 ${k + 1}번째"><span style="width:${((k + 1) / SEQ.length * 100).toFixed(1)}%"></span></div><span class="prog-t">${k + 1} / ${SEQ.length}</span>`;
-  return `<header class="hero"><span class="hero-no">${String(m.num).padStart(2, "0")}</span><div class="hero-body"><p class="eyebrow">${where}${m.num <= 2 || OPTIONAL.has(m.num) ? "" : " · " + esc(m.time)}</p><h1>${title}</h1><div class="hero-prog">${prog}</div></div></header>`;
+  return `<header class="hero"><span class="hero-no">${String(m.num).padStart(2, "0")}</span><div class="hero-body"><p class="eyebrow">${where}${m.num <= 2 || OPTIONAL.has(m.num) || later ? "" : " · " + esc(m.time)}</p><h1>${title}</h1><div class="hero-prog">${prog}</div></div></header>`;
 }
 
 // 이전/다음은 수업 순서대로. 선택 자료(11)는 순서에서 빼고, 선택 자료 페이지에서는 번호 앞뒤 수업으로 잇는다
@@ -514,6 +517,17 @@ fs.writeFileSync(path.join(OUT, "survey-status.html"), page("survey-status.html"
 }
 
 const promptsMd = fs.readFileSync(path.join(ROOT, FILES.prompts[1]), "utf8").replace(/^←.*\n/m, "");
+// 심화 묶음(09·10·12) 앞의 흐름도: 내 화면이 웹 주소가 되기까지
+{
+  const href = encodeURI(FILES.flow[0]);
+  fs.writeFileSync(path.join(OUT, "flow.html"), page("flow.html", "흐름도: 내 화면이 웹 주소가 되기까지",
+    `<h1>흐름도: 내 화면이 웹 주소가 되기까지</h1>
+  <p class="lead">심화 · 직접 만들기(09 · 10 · 12)를 시작하기 전에 전체 흐름을 한 장으로 봅니다. 화면 파일을 만들고(Claude Code), 창고에 보관·결재하고(GitHub), 주소를 붙여 공개하고(Netlify), 휴대폰에서 쓰기까지 아홉 단계입니다. <b>[다음 ▶]</b> 을 누르면 한 단계씩 볼 수 있습니다.</p>
+  <iframe class="flow-embed" src="${href}" title="흐름도: 내 화면이 웹 주소가 되기까지" style="width:100%;height:min(80vh,900px);border:1px solid #d9dde6;border-radius:12px;background:#f4f5f8"></iframe>
+  <p><a class="btn" href="${href}" target="_blank" rel="noopener">새 탭에서 크게 보기</a></p>
+  <p>이어서 보기: <a href="${MODULES.find((m) => m.num === 9).page}">09 화면 구조</a> · <a href="${MODULES.find((m) => m.num === 10).page}">10 손으로 배포</a> · <a href="${MODULES.find((m) => m.num === 12).page}">12 Claude Code로 처음부터 끝까지</a></p>`,
+    `<div class="pager"><a class="prev" href="${MODULES.find((m) => m.num === 8).page}"><span>← 이전</span>08 ${esc(MODULES.find((m) => m.num === 8).short)}</a><a class="next" href="${MODULES.find((m) => m.num === 9).page}"><span>다음 →</span>09 ${esc(MODULES.find((m) => m.num === 9).short)}</a></div>`));
+}
 fs.writeFileSync(path.join(OUT, "prompts.html"), page("prompts.html", "프롬프트 모음",
   `<p class="lead">수업에서 쓰는 프롬프트를 모았습니다. 상자 오른쪽 위 <b>[복사]</b>를 누르고 ChatGPT·Claude 입력창에 붙여넣으세요. </p><p class="lead"><a class="btn" href="${encodeURI(FILES.prompts[0])}" download="${FILES.prompts[2]}">프롬프트 모음 파일(.md) 내려받기</a> 내 업무 폴더(<code>문서 &gt; AI업무자료 &gt; 99_프롬프트</code>)에 넣어 두면 수업 뒤에도 쓸 수 있습니다.</p>` + render(promptsMd)));
 
@@ -545,9 +559,11 @@ fs.writeFileSync(path.join(OUT, "index.html"), page("index.html", "처음 화면
   <p><a class="btn" href="prework.html">사전 과제 안내 보기</a> 첫날 전까지 해 올 것과 준비물을 한 장에 정리했습니다.</p>
   <h2>1일차 (1~5교시) · AI에게 일 시키기, PRD, 스킬, 내 화면 시안</h2>
   <ol class="mods">${modItems(mods3(3, 7))}</ol>
-  <h2>2일차 (6~10교시) · 코딩 없이 자동화, 웹에 공개하기, 내 업무 화면 만들기</h2>
-  <ol class="mods">${modItems(mods3(8, 12))}</ol>
-  <p class="note">2일 연속, 총 10시간입니다. <b>1일차 16:00~21:00, 2일차 08:00~13:00</b> (하루 5교시, 1교시 = 50분 수업 + 10분 휴식). 11 Firebase 공용 장부는 수업 외 선택 자료입니다.</p>
+  <h2>2일차 (6~10교시) · 코딩 없이 자동화, 내 관심사로 화면 만들고 배포하기</h2>
+  <ol class="mods">${modItems(mods3(8, 8))}<li><a href="flow.html"><span class="no">▶</span><span class="t">흐름도: 내 화면이 웹 주소가 되기까지</span><span class="time">7교시 전 5분</span></a></li>${modItems(mods3(12, 12))}</ol>
+  <h2>과정 뒤 복습 · 선택 자료</h2>
+  <ol class="mods">${modItems(MODULES.filter((m) => [9, 10, 11].includes(m.num)))}</ol>
+  <p class="note">2일 연속, 총 10시간입니다. <b>1일차 16:00~21:00, 2일차 08:00~13:00</b> (하루 5교시, 1교시 = 50분 수업 + 10분 휴식). 2일차 7~9교시는 모듈 12 하나로 진행하고, 09 화면 구조 · 10 손으로 배포는 과정 뒤 복습, 11 Firebase 공용 장부는 수업 외 선택 자료입니다.</p>
   <h2>바로가기</h2>
   <div class="tiles">${siteLinks}</div>
   <h2>자료</h2>
