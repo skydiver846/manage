@@ -22,6 +22,7 @@ else
 fi
 echo "site-mode: $SITE_MODE"
 rm -rf "$SITE_REPO/fire-ai" && mkdir -p "$SITE_REPO/fire-ai" && cp -r "$SRC/." "$SITE_REPO/fire-ai/"   # 지운 파일도 사이트에서 빠지도록 통째로 바꾼다
+python3 "$SITE_REPO/instructor/add-pointer.py" >/dev/null 2>&1 || echo "  (큰 커서·전체 강의 링크 태그를 넣지 못했습니다: instructor/add-pointer.py 확인)"   # 큰 커서·전체 강의 링크 유지
 cp prototype-demo/network-check.html "$SITE_REPO/network-check.html"
 mkdir -p "$SITE_REPO/api/fire-signup" && cp tools/fire-signup/api/fire-signup/*.js "$SITE_REPO/api/fire-signup/"   # 교육 신청 서버 함수
 mkdir -p "$SITE_REPO/api/fire-survey" && cp tools/fire-survey/api/fire-survey/*.js "$SITE_REPO/api/fire-survey/"   # 사전 수요조사 서버 함수
